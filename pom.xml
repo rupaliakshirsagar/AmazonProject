@@ -4,7 +4,7 @@
 <groupId>Package1</groupId>
 <artifactId>AmazonProject</artifactId>
 <version>0.0.1-SNAPSHOT</version>
-<name>Project2</name>
+<name>AmazonProject</name>
 	<!--  FIXME change it to the project's website  -->
 <url>http://www.example.com</url>
 <properties>	
