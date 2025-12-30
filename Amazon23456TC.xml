@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+<!-- 
+<test name="TestCase3">
+<parameter name="browser" value="chrome"></parameter>
+  <parameter name="rowIndex" value="2"/>
+  <classes>
+    <class name="Package1.AmazonProject.TestCase3_LoginWithIncorrectCredentials"/>
+  </classes>
+</test>
+
+<test name="TestCase2">
+<parameter name="browser" value="chrome"></parameter>
+  <parameter name="rowIndex" value="1"/>
+  <classes>
+    <class name="Package1.AmazonProject.TestCase2_LoginToAmazon"/>
+  </classes>
+</test>
+
+
+  <test thread-count="5" name="Test">
+   
+    <parameter name="browser" value="chrome"></parameter>
+  <parameter name="rowIndex" value="1"/>
+   <classes>    
+      <class name="Package1.AmazonProject.TestCase4_EditProfile"/>
+      
+    </classes>
+  </test> 
+  
+  <test thread-count="5" name="TestCase5">
+   
+    <parameter name="browser" value="chrome"></parameter>
+  <parameter name="rowIndex" value="1"/>
+   <classes>    
+      <class name="Package1.AmazonProject.TestCase5_SearchProduct"/>
+      
+    </classes>
+  </test> -->
+  <!-- Test -->
+    
+  <test thread-count="5" name="TestCase6">
+   
+    <parameter name="browser" value="chrome"></parameter>
+  <parameter name="rowIndex" value="1"/>
+   <classes>    
+      <class name="Package1.AmazonProject.TestCase6_SearchProductByCategoryAndPriceFilter"/>
+      
+    </classes>
+  </test> <!-- Test -->
+  
+</suite> <!-- Suite -->
