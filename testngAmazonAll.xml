@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+  <test thread-count="10" name="TestCase3">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="rowIndex" value="2"/>
+    <classes>
+      <class name="Package1.AmazonProject.TestCase3_LoginWithIncorrectCredentials"/>
+    </classes>
+  </test>
+
+  <test thread-count="10" name="TestCase2">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="rowIndex" value="1"/>
+    <classes>
+      <class name="Package1.AmazonProject.TestCase2_LoginToAmazon"/>
+    </classes>
+  </test>
+
+  <test thread-count="5" name="TestCase4">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="rowIndex" value="1"/>
+    <classes>
+      <class name="Package1.AmazonProject.TestCase4_EditProfile"/>
+    </classes>
+  </test>
+
+  <test thread-count="5" name="TestCase7">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="rowIndex" value="1"/>
+    <classes>
+      <class name="Package1.AmazonProject.TestCase7_ProductDetailsArePresent"/>
+    </classes>
+  </test>
+
+  <test thread-count="5" name="TestCase9">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="rowIndex" value="1"/>
+    <classes>
+      <class name="Package1.AmazonProject.TestCase9_ProductAddedToCartFromProductPage"/>
+    </classes>
+  </test>
+
+  <test thread-count="5" name="TestCase10">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="rowIndex" value="1"/>
+    <classes>
+      <class name="Package1.AmazonProject.TestCase10_UpdatequantityInCart"/>
+    </classes>
+  </test>
+
+  <test thread-count="5" name="TestCase15">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="rowIndex" value="1"/>
+    <classes>
+      <class name="Package1.AmazonProject.TestCase15_RechTillCartWithoutLogin"/>
+    </classes>
+  </test>
+
+  <test thread-count="5" name="TestCase6">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="rowIndex" value="1"/>
+    <classes>
+      <class name="Package1.AmazonProject.TestCase6_SearchProductByCategoryAndPriceFilter"/>
+    </classes>
+  </test>
+
+</suite>
